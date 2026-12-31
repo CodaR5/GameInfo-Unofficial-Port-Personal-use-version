@@ -1,13 +1,13 @@
 modLoader = "javafml"
 loaderVersion = "${loader_version_range}"
 license = "${mod_license}"
-issueTrackerURL="https://github.com/CodaR5/gameinfo/issues"
+issueTrackerURL="https://github.com/CodaR5/GameInfo-Unofficial-Port-Personal-use-version/issues"
 
 [[mods]]
 modId = "${mod_id}"
 version = "${mod_version}"
 displayName = "${mod_name}"
-displayURL="https://modrinth.com/mod/gameinfo"
+displayURL="https://github.com/CodaR5/GameInfo-Unofficial-Port-Personal-use-version"
 logoFile="logo.png"
 authors = "${mod_authors}"
 description = '''${mod_description}'''
