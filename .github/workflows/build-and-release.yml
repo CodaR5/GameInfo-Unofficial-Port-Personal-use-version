@@ -5,12 +5,14 @@ on:
     branches:
       - "Fabric-Main"
       - "Neoforge-Main"
+      - "1.19.2-Fabric"
     tags:
       - 'v*'
   pull_request:
     branches:
       - "Fabric-Main"
       - "Neoforge-Main"
+      - "1.19.2-Fabric"
 
 permissions:
   contents: write
