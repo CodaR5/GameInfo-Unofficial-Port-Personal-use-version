@@ -1,9 +1,7 @@
 pluginManagement {
     repositories {
-        maven {
-            name = 'Fabric'
-            url = 'https://maven.fabricmc.net/'
-        }
         gradlePluginPortal()
     }
 }
+
+rootProject.name = 'gameinfo-1.21.1-neoforge'

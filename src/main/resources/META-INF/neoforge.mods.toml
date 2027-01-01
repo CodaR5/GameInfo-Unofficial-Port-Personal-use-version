@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="LGPL-3.0-or-later"
+issueTrackerURL="https://github.com/CodaR5/gameinfo/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${version}"
+displayName="GameInfo Unofficial Port"
+authors="ifcifc, Cyan_R6"
+description='''It shows information on the game screen, player position, slime blocks, Furnace contents, nether/overworld coordinate conversion, address you are viewing, game time.'''
+logoFile="assets/gameinfo/icon.png"
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
