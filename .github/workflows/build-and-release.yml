@@ -119,6 +119,6 @@ jobs:
 
           loaders: Fabric
 
-          game-versions: "26.4, 26.4.1"
+          game-versions: "1.19.2"
 
-          java: 25
+          java: 21
